@@ -8,6 +8,7 @@ All notable changes to SolverBenchmark.jl are recorded here. The format follows
 
 ### Added
 
+- `test/quality/explicit_imports.jl` running `ExplicitImports.test_explicit_imports(SolverBenchmark; ...)` in the `core` test group (with `ExplicitImports` added to `test/Project.toml`), keeping `all_explicit_imports_are_public` and `all_qualified_accesses_are_public` active with an explicit owner-annotated ignore list for non-public upstream qualified accesses.
 - **`BFloat16` is swept alongside `Float16`.** `default_precisions()` is now
   `(BFloat16, Float16, Float32, Float64)`, so both experiment sets grow by a
   quarter (96 runs per implicit-midpoint problem, 64 per nonlinear problem). The
