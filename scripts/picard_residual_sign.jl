@@ -1,4 +1,4 @@
-# Reproducer for `KNOWN_ISSUES.md` K7: `Picard` and the implicit-midpoint residual use
+# Reproducer for issue #54: `Picard` and the implicit-midpoint residual use
 # opposite sign conventions.
 #
 #     julia --project=. scripts/picard_residual_sign.jl
