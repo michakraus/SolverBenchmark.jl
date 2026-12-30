@@ -17,8 +17,12 @@ const NON_PUBLIC_QUALIFIED = (
     :p₀_iode,             # GeometricProblems.Pendulum
     :x₀,                  # GeometricProblems.Pendulum
     :θ₀,                  # GeometricProblems.DoublePendulum
+    :catch_exceptions,    # Logging (not declared public in Julia 1.12)
+    :handle_message,      # Logging (not declared public in Julia 1.12)
+    :min_enabled_level,   # Logging (not declared public in Julia 1.12)
+    :shouldlog,           # Logging (not declared public in Julia 1.12)
     :isconverged,         # SimpleSolvers
-    :iteration_number    # SimpleSolvers
+    :iteration_number     # SimpleSolvers
 )
 
 # `src/SolverBenchmark.jl` relies on unqualified `using` statements, so
